@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>معلومات تصميمية ونصائح قبل الطباعة | Ah.Designy</title>
+  <meta name="description" content="دليل مبسط من Ah.Designy يحتوي على نصائح تصميم وطباعة للعملاء قبل إرسال الملفات: جودة الصور، المقاسات، الألوان، CMYK، DPI، الهوامش، ملفات الشعار، وتجهيز الطلب عبر واتساب." />
+  <meta name="keywords" content="نصائح تصميم, نصائح طباعة, تجهيز ملف للطباعة, CMYK, DPI, مقاسات التصميم, تصميم جرافيك أبوظبي, طباعة أبوظبي, Ah.Designy" />
+  <meta name="author" content="Ah.Designy" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ahdesigny.pages.dev/design-tips.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="معلومات تصميمية ونصائح قبل الطباعة | Ah.Designy" />
+  <meta property="og:description" content="نصائح مهمة للعملاء قبل طلب التصميم أو الطباعة: الصور، الألوان، المقاسات، الهوامش، الملفات المطلوبة، وطريقة تجهيز الطلب." />
+  <meta property="og:url" content="https://ahdesigny.pages.dev/design-tips.html" />
+  <meta property="og:site_name" content="Ah.Designy" />
+  <meta property="og:image" content="https://ahdesigny.pages.dev/assets/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="icon" type="image/png" href="assets/icons/ah-designy-favicon.png" />
+  <link rel="stylesheet" href="style.css?v=3" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .tips-hero {
+      position: relative;
+      padding: 150px 0 90px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(255, 100, 24, .25), transparent 35%),
+        radial-gradient(circle at 15% 20%, rgba(123, 60, 255, .22), transparent 34%),
+        #050505;
+    }
+
+    .tips-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 52px 52px;
+      opacity: .35;
+      pointer-events: none;
+    }
+
+    .tips-hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .tips-label {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      padding: 10px 18px;
+      border: 1px solid rgba(255, 179, 80, .35);
+      border-radius: 999px;
+      color: #ffd28a;
+      background: rgba(255, 179, 80, .08);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    .tips-hero h1 {
+      color: #fff;
+      font-size: clamp(42px, 6vw, 78px);
+      line-height: 1.12;
+      margin: 0 0 22px;
+      letter-spacing: -1px;
+    }
+
+    .tips-hero h1 span {
+      display: block;
+      background: linear-gradient(90deg, #ff6418, #a855f7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .tips-hero p {
+      color: rgba(255,255,255,.78);
+      font-size: 18px;
+      line-height: 2;
+      margin: 0 0 32px;
+      max-width: 760px;
+    }
+
+    .tips-hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .tips-visual-card {
+      min-height: 430px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 34px;
+      padding: 34px;
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.10), rgba(255,255,255,.025)),
+        rgba(255,255,255,.035);
+      box-shadow: 0 30px 90px rgba(0,0,0,.45);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tips-visual-card::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255,100,24,.35), rgba(123,60,255,.35));
+      filter: blur(12px);
+      left: -70px;
+      bottom: -70px;
+    }
+
+    .tips-mini-chip {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: #fff;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255,255,255,.10);
+      font-weight: 800;
+    }
+
+    .tips-mini-chip span {
+      color: rgba(255,255,255,.65);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .tips-section {
+      padding: 90px 0;
+      background: #050505;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+
+    .tips-head {
+      max-width: 850px;
+      margin: 0 auto 42px;
+      text-align: center;
+    }
+
+    .tips-head h2 {
+      color: #fff;
+      font-size: clamp(34px, 4vw, 56px);
+      line-height: 1.18;
+      margin: 12px 0 16px;
+    }
+
+    .tips-head p {
+      color: rgba(255,255,255,.72);
+      font-size: 17px;
+      line-height: 2;
+      margin: 0;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .tip-card {
+      padding: 30px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.025));
+      box-shadow: 0 22px 55px rgba(0,0,0,.24);
+      min-height: 245px;
+    }
+
+    .tip-icon {
+      width: 56px;
+      height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      margin-bottom: 22px;
+      background: linear-gradient(135deg, #ff6418, #7b3cff);
+      box-shadow: 0 15px 40px rgba(123,60,255,.35);
+      font-size: 26px;
+    }
+
+    .tip-card h3 {
+      color: #fff;
+      font-size: 23px;
+      margin: 0 0 12px;
+    }
+
+    .tip-card p {
+      color: rgba(255,255,255,.70);
+      line-height: 1.9;
+      margin: 0;
+      font-size: 15.5px;
+    }
+
+    .checklist-wrap {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .checklist-box,
+    .mistakes-box {
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 34px;
+      padding: 34px;
+      background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+    }
+
+    .checklist-box h3,
+    .mistakes-box h3 {
+      color: #fff;
+      font-size: 32px;
+      margin: 0 0 22px;
+    }
+
+    .tips-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .tips-list li {
+      color: rgba(255,255,255,.78);
+      line-height: 1.8;
+      padding: 14px 18px;
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 18px;
+      background: rgba(0,0,0,.22);
+    }
+
+    .tips-list strong {
+      color: #fff;
+    }
+
+    .tips-cta {
+      margin-top: 50px;
+      padding: 38px;
+      border-radius: 34px;
+      text-align: center;
+      border: 1px solid rgba(255, 179, 80, .22);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,100,24,.18), transparent 42%),
+        linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.025));
+    }
+
+    .tips-cta h2 {
+      color: #fff;
+      font-size: clamp(30px, 4vw, 48px);
+      margin: 0 0 14px;
+    }
+
+    .tips-cta p {
+      color: rgba(255,255,255,.74);
+      line-height: 1.9;
+      margin: 0 auto 26px;
+      max-width: 760px;
+    }
+
+    .mini-info-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .mini-info-strip span {
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 18px;
+      padding: 14px 16px;
+      color: rgba(255,255,255,.78);
+      background: rgba(255,255,255,.04);
+      font-weight: 800;
+      text-align: center;
+    }
+
+    @media (max-width: 992px) {
+      .tips-hero {
+        padding: 130px 0 70px;
+      }
+
+      .tips-hero-content,
+      .checklist-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .mini-info-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .tips-hero {
+        padding: 115px 0 55px;
+      }
+
+      .tips-grid,
+      .mini-info-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .tip-card,
+      .checklist-box,
+      .mistakes-box,
+      .tips-visual-card,
+      .tips-cta {
+        border-radius: 24px;
+        padding: 24px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "معلومات تصميمية ونصائح قبل الطباعة",
+    "description": "دليل مبسط للعملاء قبل طلب التصميم أو الطباعة من Ah.Designy.",
+    "author": {
+      "@type": "Organization",
+      "name": "Ah.Designy"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ah.Designy"
+    },
+    "mainEntityOfPage": "https://ahdesigny.pages.dev/design-tips.html"
+  }
+  </script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-content">
+    <a href="index.html" class="logo">Ah.Designy</a>
+
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="all-services.html">الخدمات</a>
+      <a href="index.html#packages">الباقات</a>
+      <a href="portfolio.html">الأعمال</a>
+      <a href="design-tips.html">نصائح تصميمية</a>
+      <a href="about.html">من نحن</a>
+      <a href="faq.html">الأسئلة</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+
+    <a href="quote.html" class="header-btn">اطلب تصميمك الآن</a>
+    <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">الرئيسية</a>
+  <a href="all-services.html">الخدمات</a>
+  <a href="index.html#packages">الباقات</a>
+  <a href="portfolio.html">الأعمال</a>
+  <a href="design-tips.html">نصائح تصميمية</a>
+  <a href="about.html">من نحن</a>
+  <a href="faq.html">الأسئلة الشائعة</a>
+  <a href="index.html#contact">تواصل</a>
+  <a href="quote.html" class="mobile-menu-btn">اطلب تصميمك الآن</a>
+</div>
+
+<main>
+  <section class="tips-hero">
+    <div class="container tips-hero-content">
+      <div>
+        <span class="tips-label">معلومات تصميمية للعملاء</span>
+        <h1>
+          قبل ما تطلب التصميم
+          <span>اعرف أهم النصائح</span>
+        </h1>
+        <p>
+          جهزنا لك صفحة بسيطة تساعدك تعرف كيف ترسل طلبك بطريقة صحيحة، ما هي الملفات المطلوبة،
+          وكيف تتجنب الأخطاء الشائعة قبل التصميم أو الطباعة. الهدف أن تستلم نتيجة أوضح، أسرع، وأجمل.
+        </p>
+
+        <div class="tips-hero-actions">
+          <a href="#customer-checklist" class="btn btn-primary">شاهد قائمة التجهيز</a>
+          <a href="quote.html" class="btn btn-secondary">اطلب تصميمك الآن</a>
+        </div>
+
+        <div class="mini-info-strip">
+          <span>CMYK للطباعة</span>
+          <span>صور عالية الدقة</span>
+          <span>مقاسات واضحة</span>
+          <span>هوامش أمان</span>
+        </div>
+      </div>
+
+      <div class="tips-visual-card">
+        <div class="tips-mini-chip">
+          <strong>جودة الصورة</strong>
+          <span>High Resolution</span>
+        </div>
+        <div class="tips-mini-chip">
+          <strong>الألوان للطباعة</strong>
+          <span>CMYK</span>
+        </div>
+        <div class="tips-mini-chip">
+          <strong>وضوح المقاس</strong>
+          <span>Size + Unit</span>
+        </div>
+        <div class="tips-mini-chip">
+          <strong>ملفات الشعار</strong>
+          <span>AI / PDF / PNG</span>
+        </div>
+        <div class="tips-mini-chip">
+          <strong>النصوص النهائية</strong>
+          <span>No Typos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tips-section">
+    <div class="container">
+      <div class="tips-head">
+        <span class="section-badge">نصائح مهمة</span>
+        <h2>أشياء بسيطة تفرق كثير في جودة التصميم والطباعة</h2>
+        <p>
+          هذه النصائح تساعدك ترسل طلبك بشكل أوضح، وتختصر وقت التعديل، وتخلي النتيجة النهائية أقرب لتوقعاتك.
+        </p>
+      </div>
+
+      <div class="tips-grid">
+        <article class="tip-card">
+          <div class="tip-icon">🖼️</div>
+          <h3>استخدم صور واضحة</h3>
+          <p>
+            كلما كانت الصور أعلى جودة كانت نتيجة التصميم والطباعة أفضل. تجنب الصور المرسلة كثيراً عبر واتساب إذا فقدت جودتها.
+          </p>
+        </article>
+
+        <article class="tip-card">
+          <div class="tip-icon">📏</div>
+          <h3>حدد المقاس من البداية</h3>
+          <p>
+            اكتب المقاس بالسنتيمتر أو البكسل حسب الاستخدام. المقاس مهم جداً للبوسترات، الرول أب، الستيكرات، والكروت.
+          </p>
+        </article>
+
+        <article class="tip-card">
+          <div class="tip-icon">🎨</div>
+          <h3>ألوان الطباعة مختلفة قليلاً</h3>
+          <p>
+            ألوان الشاشة قد تختلف عن الطباعة بسبب اختلاف الإضاءة ونظام الألوان. لذلك نجهز الملفات بما يناسب الطباعة قدر الإمكان.
+          </p>
+        </article>
+
+        <article class="tip-card">
+          <div class="tip-icon">✍️</div>
+          <h3>راجع النصوص قبل الإرسال</h3>
+          <p>
+            أرسل النص النهائي بدون أخطاء، خصوصاً الأسماء، الأرقام، العناوين، ومعلومات التواصل لأنها أهم عناصر التصميم.
+          </p>
+        </article>
+
+        <article class="tip-card">
+          <div class="tip-icon">🧾</div>
+          <h3>ارسل الشعار بأفضل صيغة</h3>
+          <p>
+            الأفضل إرسال الشعار بصيغة AI أو PDF أو PNG شفاف بدقة عالية، حتى يظهر واضحاً في التصميم والطباعة.
+          </p>
+        </article>
+
+        <article class="tip-card">
+          <div class="tip-icon">✅</div>
+          <h3>اعتمد المعاينة قبل الطباعة</h3>
+          <p>
+            قبل الطباعة، راجع المعاينة النهائية وتأكد من النصوص والمقاسات والألوان وترتيب العناصر.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tips-section" id="customer-checklist">
+    <div class="container">
+      <div class="tips-head">
+        <span class="section-badge">قبل إرسال الطلب</span>
+        <h2>ماذا ترسل لنا عبر واتساب؟</h2>
+        <p>
+          كلما كانت تفاصيل الطلب أوضح، كان الرد أسرع والتصميم أدق.
+        </p>
+      </div>
+
+      <div class="checklist-wrap">
+        <div class="checklist-box">
+          <h3>قائمة التجهيز</h3>
+          <ul class="tips-list">
+            <li><strong>نوع الخدمة:</strong> بوستر، ستيكر، رول أب، منيو، هوية، سوشيال ميديا...</li>
+            <li><strong>المقاس:</strong> مثال: A1، 84×200 سم، 9×5.5 سم، أو مقاس خاص.</li>
+            <li><strong>النصوص:</strong> أرسل الكلام النهائي كما تريد ظهوره في التصميم.</li>
+            <li><strong>الصور والشعار:</strong> أرسل أفضل نسخة متوفرة بجودة عالية.</li>
+            <li><strong>الكمية:</strong> إذا الطلب طباعة، اذكر الكمية المطلوبة.</li>
+            <li><strong>الموعد:</strong> أخبرنا إذا كان عندك وقت محدد للتسليم.</li>
+          </ul>
+        </div>
+
+        <div class="mistakes-box">
+          <h3>أخطاء يفضل تتجنبها</h3>
+          <ul class="tips-list">
+            <li>إرسال صور صغيرة جداً ثم طلب طباعتها بمقاس كبير.</li>
+            <li>عدم تحديد المقاس أو نوع الاستخدام من البداية.</li>
+            <li>إرسال نصوص غير نهائية ثم تعديلها كثيراً بعد التصميم.</li>
+            <li>استخدام شعار مأخوذ من لقطة شاشة أو صورة منخفضة الجودة.</li>
+            <li>اعتماد التصميم بدون مراجعة رقم الهاتف أو الاسم أو التاريخ.</li>
+            <li>طلب ألوان مطابقة 100% للشاشة، لأن الطباعة قد تختلف قليلاً حسب الخامة والجهاز.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tips-cta">
+        <h2>جاهز ترسل طلبك؟</h2>
+        <p>
+          أرسل لنا نوع الخدمة، المقاس، النصوص، الصور، والكمية المطلوبة، وسنساعدك في اختيار الأنسب للتصميم أو الطباعة.
+        </p>
+        <a class="btn btn-primary" target="_blank" href="https://wa.me/971505543898?text=مرحباً%20Ah.Designy،%20أريد%20طلب%20تصميم%20أو%20طباعة.%0Aنوع%20الخدمة:%0Aالمقاس:%0Aالكمية:%0Aالنصوص:%0Aالموعد%20المطلوب:">
+          تواصل عبر واتساب
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo">Ah.Designy</a>
+      <p>
+        خدمات تصميم جرافيك وطباعة في الإمارات، نساعدك في تحويل أفكارك إلى تصاميم واضحة،
+        مرتبة، وجاهزة للطباعة أو النشر.
+      </p>
+      <a class="footer-whatsapp" target="_blank"
+        href="https://wa.me/971505543898?text=مرحباً%20Ah.Designy،%20أريد%20الاستفسار%20عن%20خدمة.">
+        تواصل عبر واتساب
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h4>التصميم</h4>
+      <a href="graphic-design-services-abu-dhabi.html">تصميم جرافيك</a>
+      <a href="logo-brand-identity-abu-dhabi.html">شعار وهوية بصرية</a>
+      <a href="social-media-design-uae2.html">تصاميم سوشيال ميديا</a>
+      <a href="menu-design-abu-dhabi.html">تصميم منيو</a>
+      <a href="design-tips.html">نصائح تصميمية للعملاء</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>الطباعة</h4>
+      <a href="stickers-printing-abu-dhabi.html">طباعة ستيكرات</a>
+      <a href="sticker-sheet-design-uae.html">ستيكرات شيت</a>
+      <a href="cup-stickers-printing-uae.html">ستيكرات أكواب الشاي والكوفي</a>
+      <a href="roll-up-banner-printing-abu-dhabi.html">رول أب ستاند</a>
+      <a href="banner-signage-design-abu-dhabi.html">بنرات ولوحات إعلانية</a>
+      <a href="school-posters-abu-dhabi.html">بوسترات وطباعة مدرسية</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>الطلاب والخدمات المكتبية</h4>
+      <a href="school-posters-abu-dhabi.html">بوسترات مدرسية</a>
+      <a href="student-projects-powerpoint-uae.html">PowerPoint ومشاريع طلاب</a>
+      <a href="cv-design-abu-dhabi.html">تصميم سيرة ذاتية CV</a>
+      <a href="official-letters-requests-uae.html">طلبات وخطابات رسمية</a>
+      <a href="office-services-abu-dhabi.html">تنسيق Word و PDF</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>المناسبات</h4>
+      <a href="event-invitations-themes-uae.html">ثيمات ودعوات إلكترونية</a>
+      <a href="graduation-gifts-printing-uae.html">توزيعات تخرج ومناسبات</a>
+      <a href="event-invitations-themes-uae.html">دعوات زفاف</a>
+      <a href="event-invitations-themes-uae.html">مباركة مولود</a>
+      <a href="graduation-gifts-printing-uae.html">كروت وستيكرات مناسبات</a>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Ah.Designy. All rights reserved.</p>
+    <div>
+      <a target="_blank" href="https://www.instagram.com/ah.designy/">Instagram</a>
+      <a target="_blank" href="https://www.behance.net/ahdesign2050">Behance</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/971505543898" target="_blank" class="floating-whatsapp" aria-label="تواصل عبر واتساب">
+  <span>واتساب</span>
+</a>
+
+<script src="script.js?v=3"></script>
+</body>
+</html>
